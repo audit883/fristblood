@@ -1,0 +1,2 @@
+# fristblood
+my frist code
